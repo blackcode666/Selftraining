@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootcode 3</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <script src="script.js" defer></script>
+    <nav>
+        <div id="navbar">
+            <h3>BC3</h3>
+            <a href="#header">Home</a>
+            <a href="#profile">Profile</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="contact">Contact</a>
+        </div>
+    </nav>
+
+    <hr>
+
+    <header>
+        <div id="header">
+            <img src="img/Computer.jpeg" alt="computer" id="computer">
+            <h1>Bootcode 3</h1>
+            <h4>here is how i practice my code</h4>
+        </div>
+    </header>
+
+    <hr>
+
+    <div id="portrait">
+        <img src="img/portrait.png" alt="portrait" id="pormag">
+    </div>
+
+    <div id="profile">
+        <h3>Fullstack Develpoper</h3>
+        <h4>Albram Ramadhan</h4>
+        <p>I'm a future professional fullstack developer, rightnow i'm practicing on
+            basic website coding fundemental, even tho generative ai prompting is available
+            without understanding the basic coding fundemental, the code would be unsustainable
+            as the maker doesn't understand anything the ai build
+        </p>
+    </div>
+
+    <hr>
+
+    <div id="skills">
+        <h3>My Skills</h3>
+        <div class="skills-container">
+            <div class="skills-card">HTML</div>
+            <div class="skills-card">CSS</div>
+            <div class="skills-card">JavaScript</div>
+            <div class="skills-card">React</div>
+            <div class="skills-card">Github</div>
+            <div class="skills-card">Ai Prompt</div>
+    </div>
+            
+
+        </div>
+    </div>
+    <hr>
+    <div id="projects">
+        <div class="projects-container">
+            <h3>Projects</h3>
+            <p>here's my mini interactive projects creation i've been working to be displayed 
+            in my portofolio
+            </p>
+
+            <div class="project-card">
+        
+    <div class="calculator">
+          <h4>Calculator</h4>
+    <input type="text" id="display" readonly>
+    
+    <button onclick="pencetAngka('7')">7</button>
+    <button onclick="pencetAngka('8')">8</button>
+    <button onclick="pencetAngka('9')">9</button>
+    <button onclick="pilihOperator('/')">/</button>
+    <br>
+    
+    <button onclick="pencetAngka('4')">4</button>
+    <button onclick="pencetAngka('5')">5</button>
+    <button onclick="pencetAngka('6')">6</button>
+    <button onclick="pilihOperator('*')">*</button>
+    <br>
+    
+    <button onclick="pencetAngka('1')">1</button>
+    <button onclick="pencetAngka('2')">2</button>
+    <button onclick="pencetAngka('3')">3</button>
+    <button onclick="pilihOperator('-')">-</button>
+    <br>
+    
+    <button onclick="pencetAngka('0')">0</button>
+
+    <button onclick="pilihOperator('+')">+</button>
+    <button onclick="hitungHasil()">=</button>
+    <button onclick="hapus()">C</button>
+
+
+            </div>
+        </div>
+    </div>
+
+    
+    </div>
+    
+</body>
+</html>
